@@ -17,7 +17,7 @@ export default function App() {
       <Nav page={page} setPage={setPage} />
 
       <main>
-        {page === "home"  && <HomePage />}
+        {page === "home"  && <HomePageee />}
         {page === "about" && <AboutPage />}
       </main>
 
